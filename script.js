@@ -384,7 +384,7 @@ const preguntas = [
         pregunta: "¿Cuál de estos jugadores fue expulsado durante el Mundial 2026?",
         opciones: ["Enzo Fernández", "Lionel Messi", "Rodri", "Harry Kane"],
         correcta: 0
-    }
+    },
 
     // ===== PREGUNTAS DE PÁGINAS DEL ÁLBUM =====
 
