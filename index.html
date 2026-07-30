@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Trivia Mundial 2026</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="contenedor">
+
+        <h1>🏆 TRIVIA MUNDIAL 2026 ⚽</h1>
+
+        <p class="subtitulo">
+            ¿Cuánto sabes del Mundial 2026?
+        </p>
+
+        <div id="pantallaInicio" class="tarjeta-inicio">
+
+            <h2>¡Bienvenido!</h2>
+
+            <p>Ingresa tu nombre para comenzar:</p>
+
+            <input
+                type="text"
+                id="nombreJugador"
+                placeholder="Tu nombre"
+                autocomplete="off"
+            >
+
+            <button id="botonComenzar">
+                COMENZAR
+            </button>
+
+        </div>
+        <!-- PANTALLA DEL JUEGO -->
+        <div id="pantallaJuego" class="pantalla-juego oculto">
+
+            <div class="info-juego">
+                <span id="jugadorActual">Jugador</span>
+                <span id="puntaje">Puntos: 0</span>
+            </div>
+
+            <div class="tarjeta-pregunta">
+
+                <p id="numeroPregunta">Pregunta 1 de 10</p>
+
+                <h2 id="pregunta">
+                    Aquí aparecerá la pregunta
+                </h2>
+
+                <div class="alternativas">
+
+                    <button class="alternativa" id="respuesta0">
+                        Respuesta A
+                    </button>
+
+                    <button class="alternativa" id="respuesta1">
+                        Respuesta B
+                    </button>
+
+                    <button class="alternativa" id="respuesta2">
+                        Respuesta C
+                    </button>
+
+                    <button class="alternativa" id="respuesta3">
+                        Respuesta D
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+        <!-- PANTALLA FINAL -->
+<div id="pantallaFinal" class="pantalla-final oculto">
+
+    <div class="tarjeta-final">
+
+        <h2>🏆 ¡TRIVIA TERMINADA!</h2>
+
+        <p id="nombreFinal">Jugador</p>
+
+        <div id="puntajeFinal" class="puntaje-final">
+            0 puntos
+        </div>
+
+        <p id="resultadoFinal">
+            0 de 10 respuestas correctas
+        </p>
+
+        <p id="mensajeFinal" class="mensaje-final">
+            ¡Buen intento! ⚽
+        </p>
+
+        <button id="botonReiniciar">
+            🔄 JUGAR DE NUEVO
+        </button>
+
+    </div>
+
+</div>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

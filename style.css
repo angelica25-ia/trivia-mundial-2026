@@ -1,0 +1,193 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #071952, #0b666a);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.contenedor {
+    width: 90%;
+    max-width: 700px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.subtitulo {
+    font-size: 20px;
+    margin-bottom: 35px;
+}
+
+.tarjeta-inicio {
+    background: white;
+    color: #071952;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.tarjeta-inicio h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.tarjeta-inicio p {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+#nombreJugador {
+    width: 100%;
+    padding: 15px;
+    font-size: 18px;
+    border: 2px solid #0b666a;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    outline: none;
+}
+
+#nombreJugador:focus {
+    border-color: #f4b400;
+}
+
+#botonComenzar {
+    width: 100%;
+    padding: 16px;
+    border: none;
+    border-radius: 10px;
+    background: #f4b400;
+    color: #071952;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#botonComenzar:hover {
+    transform: scale(1.03);
+}
+/* ========================================
+   PANTALLA DEL JUEGO
+======================================== */
+
+.oculto {
+    display: none;
+}
+
+.pantalla-juego {
+    width: 100%;
+}
+
+.info-juego {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+#jugadorActual {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 10px 18px;
+    border-radius: 10px;
+}
+
+#puntaje {
+    background: #f4b400;
+    color: #071952;
+    padding: 10px 18px;
+    border-radius: 10px;
+}
+
+.tarjeta-pregunta {
+    background: white;
+    color: #071952;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+#numeroPregunta {
+    color: #0b666a;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+#pregunta {
+    font-size: 26px;
+    margin-bottom: 30px;
+    line-height: 1.3;
+}
+
+.alternativas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.alternativa {
+    min-height: 70px;
+    padding: 15px;
+    border: 2px solid #0b666a;
+    border-radius: 12px;
+    background: white;
+    color: #071952;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.alternativa:hover {
+    background: #0b666a;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* Para celulares */
+@media (max-width: 600px) {
+
+    h1 {
+        font-size: 30px;
+    }
+
+    .alternativas {
+        grid-template-columns: 1fr;
+    }
+
+    #pregunta {
+        font-size: 22px;
+    }
+
+    .tarjeta-pregunta {
+        padding: 25px 20px;
+    }
+}
+.alternativa.correcta {
+    background-color: #28a745;
+    color: white;
+    border-color: #28a745;
+}
+
+.alternativa.incorrecta {
+    background-color: #dc3545;
+    color: white;
+    border-color: #dc3545;
+}
+
+.alternativa:disabled {
+    cursor: not-allowed;
+    opacity: 1;
+}
